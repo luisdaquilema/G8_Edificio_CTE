@@ -14,4 +14,4 @@ Presentar el diagrama unifilar, el informe en plantilla FV sin campos n/d y los 
 - `results/`: Excel `Datos_PVSOL_D03_CTE.xlsx` (fila 2 de `DATOS_PVSOL` con valores numéricos) y salidas de verificación.
 ```[cite: 2, 4, 5]
 
-Después de tener la estructura base, solo faltará subir los archivos del CTE (sin incluir Bloque B ni campos `n/d`) y asegurarte de que cada integrante haga al menos un `commit` desde su cuenta antes de copiar el enlace del repositorio en la entrega[cite: 2, 4, 5].
+
