@@ -2,7 +2,7 @@
 
 - **Grupo:** G08
 - **Proyecto asignado:** CTE (Centro de Tecnología Educativa) — Proyecto fotovoltaico por edificio (PV*SOL)
-- **Integrantes:** [Nombre Integrante 1], [Nombre Integrante 2], ...
+- **Integrantes:** [LUIS DAQUILEMA ], [WILIAN TORRES], ...
 
 ## Objetivo
 Recalcular el sistema fotovoltaico del edificio CTE en el campus UNACH (vía a Guano, Riobamba) aplicando los parámetros comunes del proyecto.
