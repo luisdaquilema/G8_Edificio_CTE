@@ -1,1 +1,20 @@
 
+# Archivos temporales de sistema y oficina
+~$*
+Thumbs.db
+Desktop.ini
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Respaldos automaticos de SketchUp
+*.skb
+
+# Entornos y caches locales si usas scripts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
